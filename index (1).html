@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio — Antônio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <!-- Cabeçalho -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <img src="images/Desafio Dev2.png" alt="Logo Desafio Dev" class="brand-logo" />
+      </a>
+
+      <nav class="nav">
+        <a href="#sobre">Sobre mim</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#contato" class="btn btn-primary">Contato</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Abrir menu"><i class="bi bi-list"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Central -->
+    <section class="hero" id="sobre">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Olá, eu sou o <span>Antônio</span>.</h1>
+          <p>
+            tenho 20 anos e atualmente estou cursando o 3º período de Engenharia de Materiais. Tenho grande interesse por áreas tecnológicas em geral, com foco tanto em comercialização quanto em desenvolvimento. Meu objetivo é me inscrever para a área Comercial como primeira opção e para Desenvolvimento (Dev) como segunda, buscando aplicar e expandir meus conhecimentos em diferentes aspectos do setor tecnológico.
+          </p>
+          <a href="#hobbies" class="btn btn-secondary">Ver meus hobbies</a>
+        </div>
+        <div class="hero-photo">
+          <img src="images/imagen pessoa.png" alt="Foto de Antônio" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Hobbies -->
+    <section class="hobbies" id="hobbies" aria-labelledby="hobbies-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 id="hobbies-title">Meus hobbies</h2>
+          <p>Curto construir coisas, programar, ouvir música, jogar e assistir bons filmes.</p>
+        </header>
+
+        <!-- Tabs -->
+        <div class="tabs" role="tablist" aria-label="Categorias de hobbies">
+          <button class="tab active" role="tab" aria-selected="true" aria-controls="painel-filmes" id="tab-filmes">
+            <i class="bi bi-film"></i> Filmes
+          </button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="painel-musica" id="tab-musica" tabindex="-1">
+            <i class="bi bi-music-note-beamed"></i> Música
+          </button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="painel-jogos" id="tab-jogos" tabindex="-1">
+            <i class="bi bi-controller"></i> Jogos
+          </button>
+        </div>
+
+        <!-- Painels -->
+        <div class="tab-panels">
+          <!-- Filmes -->
+          <div class="tab-panel show" role="tabpanel" id="painel-filmes" aria-labelledby="tab-filmes">
+            <div class="cards">
+              <article class="card">
+                <h3>Interestelar</h3>
+                <p>Ficção científica com trilha marcante e narrativa sobre exploração, tempo e propósito.</p>
+              </article>
+              <article class="card">
+                <h3>A Origem</h3>
+                <p>Suspense sci‑fi com camadas de sonho e visual icônico.</p>
+              </article>
+              <article class="card">
+                <h3>Homem‑Aranha: No Aranhaverso</h3>
+                <p>Animação inovadora, ritmo forte e estética de HQ.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Música -->
+          <div class="tab-panel" role="tabpanel" id="painel-musica" aria-labelledby="tab-musica" hidden>
+            <div class="cards">
+              <article class="card">
+                <h3>Matuê</h3>
+                <p>Trap brasileiro com melodias fortes e experimentações.</p>
+              </article>
+              <article class="card">
+                <h3>Teto</h3>
+                <p>Flow versátil e refrões marcantes — ótima trilha pra estudar/codar.</p>
+              </article>
+              <article class="card">
+                <h3>Felipe Ret</h3>
+                <p>Barra pesada e mensagens sobre foco, evolução e disciplina.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Jogos -->
+          <div class="tab-panel" role="tabpanel" id="painel-jogos" aria-labelledby="tab-jogos" hidden>
+            <div class="cards">
+              <article class="card">
+                <h3>Minecraft</h3>
+                <p>Criação livre, automações e engenharia em blocos — perfeito para inventar.</p>
+              </article>
+              <article class="card">
+                <h3>Forza Horizon 5</h3>
+                <p>Simulação casual com mapas lindos e carros — hobby de velocidade.</p>
+              </article>
+              <article class="card">
+                <h3>Watch Dogs 2</h3>
+                <p>Mundo aberto com hacking e criatividade nas abordagens.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="contato" id="contato" aria-labelledby="contato-title">
+      <div class="container contato-grid">
+        <header class="section-head">
+          <h2 id="contato-title">Contato</h2>
+          <p>Estou gostando muito de toda a experiência no CITi e espero poder continuar essa troca com vocês.</p>
+        </header>
+
+        <div class="contact-cta">
+          <a class="btn btn-primary" href="mailto:afbcf@cin.ufpe.br.com">
+            <i class="bi bi-envelope-fill"></i> Enviar e‑mail
+          </a>
+          <a class="btn btn-outline" href="#">
+             <i class="bi bi-linkedin"></i> LinkedIn 
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <!-- <small>© <span id="ano"></span> Antônio — Todos os direitos reservados.</small> -->
+    </div>
+  </footer>
+
+  <script>
+    // Menu mobile
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('open');
+      toggle.classList.toggle('open');
+    });
+
+    // Tabs (Filmes, Música, Jogos)
+    const tabs = document.querySelectorAll('.tab');
+    const panels = document.querySelectorAll('.tab-panel');
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        // visual
+        tabs.forEach(t => {
+          t.classList.remove('active');
+          t.setAttribute('aria-selected', 'false');
+          t.setAttribute('tabindex', '-1');
+        });
+        tab.classList.add('active');
+        tab.setAttribute('aria-selected', 'true');
+        tab.removeAttribute('tabindex');
+
+        // panels
+        panels.forEach(p => {
+          p.classList.remove('show');
+          p.setAttribute('hidden', 'true');
+        });
+        const target = document.getElementById(tab.getAttribute('aria-controls'));
+        target.classList.add('show');
+        target.removeAttribute('hidden');
+      });
+    });
+
+    // Footer year
+    document.getElementById('ano').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

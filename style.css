@@ -1,0 +1,137 @@
+/* Base */
+:root{
+  --bg:#0b2b3a;
+  --bg-2:#0f3d51;
+  --paper:#ffffff;
+  --ink:#0b1f28;
+  --muted:#5e7a86;
+  --brand:#1a7db6;
+  --brand-2:#155f89;
+  --accent:#ffd166;
+  --radius-xl:24px;
+  --radius-lg:18px;
+  --radius-md:12px;
+  --shadow:0 10px 30px rgba(0,0,0,.12);
+}
+
+*{ box-sizing: border-box; }
+html,body{ height:100%; }
+body{
+  margin:0;
+  font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  line-height:1.6;
+  color:var(--ink);
+  background:linear-gradient(180deg, #eaf4f8 0%, #f7fbfd 100%);
+}
+
+img{ max-width:100%; display:block; }
+
+.container{
+  width:min(1120px, 92%);
+  margin-inline:auto;
+}
+
+/* Cebeçalho */
+.site-header{
+  background:#ffffff;
+  box-shadow:var(--shadow);
+  position:sticky; top:0; z-index:20;
+}
+.header-inner{
+  display:flex; align-items:center; justify-content:space-between;
+  padding:12px 0;
+}
+.brand-logo{ height:48px; width:auto; }
+.nav{
+  display:flex; gap:24px; align-items:center;
+}
+.nav a{
+  color:var(--ink); text-decoration:none; font-weight:600;
+}
+.nav a:hover{ color:var(--brand); }
+.menu-toggle{ display:none; background:none; border:0; font-size:28px; }
+
+.btn{
+  display:inline-flex; align-items:center; gap:8px;
+  padding:10px 18px; border-radius:999px; border:2px solid transparent;
+  font-weight:600; text-decoration:none; cursor:pointer;
+  transition:.2s ease-in-out; white-space:nowrap;
+}
+.btn-primary{ background:var(--brand); color:white; }
+.btn-primary:hover{ background:var(--brand-2); transform:translateY(-1px); }
+.btn-secondary{ background:var(--accent); color:#1d1d1d; }
+.btn-secondary:hover{ filter:brightness(.95); transform:translateY(-1px); }
+.btn-outline{ background:transparent; border-color:var(--brand); color:var(--brand); }
+.btn-outline:hover{ background:var(--brand); color:white; }
+
+/* Central */
+.hero{ padding:56px 0; }
+.hero-grid{
+  display:grid; grid-template-columns:1.1fr .9fr; gap:48px; align-items:center;
+}
+.hero-text h1{ font-size:clamp(28px, 4vw, 44px); margin:0 0 12px; }
+.hero-text h1 span{ color:var(--brand); }
+.hero-text p{ color:#233742; margin:0 0 24px; }
+
+/* Section head */
+.section-head h2{ font-size:clamp(24px, 3vw, 36px); margin:0; }
+.section-head p{ color:var(--muted); margin:.25rem 0 0; }
+.section-head{ margin-bottom:18px; }
+
+/* Hobbies */
+.hobbies{ padding:40px 0 24px; }
+.tabs{
+  background:#0d5a7a;
+  border-radius:var(--radius-lg);
+  padding:8px;
+  display:flex; gap:8px; flex-wrap:wrap;
+  margin:18px 0 12px;
+}
+.tab{
+  flex:1 1 auto;
+  min-width:140px;
+  background:#0f6e94;
+  color:#e9f6fb;
+  border:0; padding:12px 14px; border-radius:12px; cursor:pointer;
+  font-weight:600; display:flex; align-items:center; gap:8px;
+  transition:.2s;
+}
+.tab:hover{ filter:brightness(1.05); transform:translateY(-1px); }
+.tab.active{ background:#1390c9; color:#ffffff; box-shadow:var(--shadow); }
+
+.tab-panels{ margin-top:16px; }
+.tab-panel{ animation:fade .25s ease; }
+.tab-panel.show{ display:block; }
+.tab-panel:not(.show){ display:none; }
+
+.cards{
+  display:grid; grid-template-columns: repeat(3, 1fr); gap:18px;
+}
+.card{
+  background:var(--paper); border-radius:var(--radius-md); padding:18px; box-shadow:var(--shadow);
+}
+.card h3{ margin:0 0 8px; }
+.card p{ margin:0; color:#35505c; }
+
+@keyframes fade{ from{opacity:0; transform:translateY(6px);} to{opacity:1; transform:none;} }
+
+/* Contato */
+.contato{ padding:32px 0 56px; }
+.contato-grid{ display:grid; gap:16px; }
+.contact-cta{ display:flex; gap:12px; flex-wrap:wrap; }
+
+/* Footer */
+.site-footer{ background:#ffffff; box-shadow:var(--shadow); }
+.footer-inner{ padding:16px 0; text-align:center; color:#4a6874; }
+
+/* Responsive */
+@media (max-width: 900px){
+  .hero-grid{ grid-template-columns:1fr; }
+  .cards{ grid-template-columns:1fr; }
+  .nav{ display:none; }
+  .menu-toggle{ display:block; }
+  .nav.open{
+    position:absolute; right:4%; top:64px; background:#fff; box-shadow:var(--shadow);
+    padding:12px; border-radius:12px; display:flex; flex-direction:column; gap:12px;
+  }
+}
